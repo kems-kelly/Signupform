@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignUp Form</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="signup-container">
+      <div class="signup-card">
+        <div class="signup-icon">
+          <img src="./image/contactlogo.png" alt="" />
+        </div>
+        <h2>Create Account</h2>
+        <p>Join us and start your journey</p>
+
+        <div class="social-login">
+          <button class="social-btn">
+            <i class="ri-google-fill"></i>
+          </button>
+          <button class="social-btn">
+            <i class="ri-apple-fill"></i>
+          </button>
+        </div>
+
+        <div class="divider">or sign up with email</div>
+        <div class="input-field">
+          <label for="fullname">Full Name</label>
+          <div class="input-group">
+            <i class="fas fa-user"></i>
+            <input type="text" id="fullname" placeholder="John Doe" />
+          </div>
+        </div>
+
+        <div class="input-field">
+          <label for="email">Email Address</label>
+          <div class="input-group">
+            <i class="fas fa-envelope"></i>
+            <input type="email" id="email" placeholder="you@example.com" />
+          </div>
+        </div>
+
+        <div class="input-field">
+          <label for="password">Password</label>
+          <div class="input-group">
+            <i class="fas fa-lock"></i>
+            <input
+              type="password"
+              id="password"
+              placeholder="Create a strong password"
+            />
+            <i
+              class="far fa-eye eye-icon"
+              onclick="togglePassword('password')"
+            ></i>
+          </div>
+        </div>
+
+        <div class="input-field">
+          <label for="confirmPassword">Confirm Password</label>
+          <div class="input-group">
+            <i class="fas fa-lock"></i>
+            <input
+              type="password"
+              id="confirmPassword"
+              placeholder="Re-enter your password"
+            />
+            <i
+              class="far fa-eye eye-icon"
+              onclick="togglePassword('confirmPassword')"
+            ></i>
+          </div>
+        </div>
+
+        <label class="checkbox">
+          <input type="checkbox" />
+          <p>I agree to the Terms of Service & Policy</p>
+        </label>
+
+        <button class="signup-btn">Create Account</button>
+      </div>
+    </div>
+  </body>
+</html>
